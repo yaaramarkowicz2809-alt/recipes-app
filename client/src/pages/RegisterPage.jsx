@@ -1,6 +1,6 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
+import photo from '../assets/photos/salad.jpg';
 import AuthForm from '../components/AuthForm.jsx';
-import DishArt from '../components/DishArt.jsx';
 import { Loading } from '../components/States.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { usePageTitle } from '../hooks/usePageTitle.js';
@@ -28,7 +28,7 @@ export default function RegisterPage() {
   if (user) return <Navigate to={state?.from ?? '/'} replace />;
   return (
     <div className="auth">
-      <DishArt category="סלט" />
+      <img className="auth-photo" src={photo} alt="" />
       <div className="auth-panel">
         <h1>הרשמה</h1>
         <AuthForm fields={fields} validate={validateRegister} submitLabel="יצירת חשבון" onSubmit={register} />

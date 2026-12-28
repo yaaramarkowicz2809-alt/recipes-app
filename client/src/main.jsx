@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
-import '@fontsource-variable/rubik';
-import '@fontsource/suez-one';
+import '@fontsource-variable/assistant';
+import '@fontsource/gveret-levin';
 import './styles.css';
 import App from './App.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';

@@ -76,6 +76,7 @@ server/
   test/           בדיקות API
 client/
   src/
+    assets/       תמונות האוכל
     context/      AuthContext, המשתמש המחובר
     hooks/        טעינת נתונים וכותרת העמוד
     components/   קומפוננטות משותפות
@@ -107,3 +108,7 @@ client/
 | `/api/comments/:id` | PUT, DELETE | מי שכתב את התגובה |
 
 פרמטרים לחיפוש ב־`GET /api/recipes`: ‏`q`, `category`, `cuisine`, `maxMinutes`, `author`, `sort` (`newest`, `rating`, `quickest`) ו־`page`.
+
+## תמונות
+
+תמונות האוכל הן מ־Unsplash ושמורות בפרויקט. שמות הצלמים נמצאים ב־[CREDITS.md](client/src/assets/photos/CREDITS.md). כל מתכון מקבל תמונה לפי השם או הקטגוריה שלו (`client/src/photos.js`).

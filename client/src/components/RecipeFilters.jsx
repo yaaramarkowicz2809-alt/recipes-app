@@ -1,5 +1,5 @@
 import { CATEGORIES, CUISINES, SORTS, TIME_LIMITS } from '../constants.js';
-import DishArt from './DishArt.jsx';
+import { CATEGORY_PHOTOS } from '../photos.js';
 import Field from './Field.jsx';
 
 export default function RecipeFilters({ params, onChange, onClear }) {
@@ -17,7 +17,7 @@ export default function RecipeFilters({ params, onChange, onClear }) {
         {CATEGORIES.map((name) => (
           <button key={name} type="button" className="category" aria-pressed={name === category}
             onClick={() => onChange('category', name === category ? '' : name)}>
-            <DishArt category={name} />
+            <img src={CATEGORY_PHOTOS[name]} alt="" />
             {name}
           </button>
         ))}

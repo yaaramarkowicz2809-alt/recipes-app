@@ -1,0 +1,16 @@
+# קרדיטים לתמונות
+
+כל התמונות מ־[Unsplash](https://unsplash.com), ברישיון חופשי לשימוש ([Unsplash License](https://unsplash.com/license)).
+
+| קובץ | צילום | מקור |
+| --- | --- | --- |
+| shakshuka.jpg | Yoav Aziz | https://unsplash.com/photos/422N7Nwq5XY |
+| pasta.jpg | Paish Zaini | https://unsplash.com/photos/-9UJTnXpUXM |
+| main.jpg | khloe arledge | https://unsplash.com/photos/ND3edEmzcdQ |
+| starter.jpg | Margarita Zueva | https://unsplash.com/photos/SPeXhfb3tFI |
+| side.jpg | Zoshua Colah | https://unsplash.com/photos/5Fii0b2wc3I |
+| salad.jpg | Monika Borys | https://unsplash.com/photos/xbwMkgORF5U |
+| soup.jpg | Karyna Panchenko | https://unsplash.com/photos/2beCqCd8mAc |
+| pastry.jpg | Conor Brown | https://unsplash.com/photos/sqkXyyj4WdE |
+| dessert.jpg | Hybrid Storytellers | https://unsplash.com/photos/6iNHI8joSH0 |
+| drink.jpg | Charity Beth Long | https://unsplash.com/photos/_PaXoN4_2s0 |

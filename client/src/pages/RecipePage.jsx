@@ -2,13 +2,13 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api/client.js';
 import CommentSection from '../components/CommentSection.jsx';
 import ConfirmButton from '../components/ConfirmButton.jsx';
-import DishArt from '../components/DishArt.jsx';
 import ReviewSection from '../components/ReviewSection.jsx';
 import { RatingSummary } from '../components/Stars.jsx';
 import { ErrorState, Loading } from '../components/States.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useFetch } from '../hooks/useFetch.js';
 import { usePageTitle } from '../hooks/usePageTitle.js';
+import { photoFor } from '../photos.js';
 import { formatMinutes } from '../utils.js';
 
 export default function RecipePage() {
@@ -29,7 +29,7 @@ export default function RecipePage() {
   return (
     <article className="recipe">
       <header className="recipe-head">
-        <DishArt category={recipe.category} cuisine={recipe.cuisine} />
+        <img className="recipe-photo" src={photoFor(recipe)} alt="" width="900" height="675" />
         <div className="recipe-intro">
           <p className="card-tags">
             {recipe.category}, {recipe.cuisine}
