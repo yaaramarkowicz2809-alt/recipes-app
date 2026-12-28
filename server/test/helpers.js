@@ -59,3 +59,16 @@ export async function registeredClient(name) {
   });
   return Object.assign(client, { user: res.body });
 }
+
+export const sampleRecipe = {
+  title: 'שקשוקה',
+  description: 'ביצים ברוטב עגבניות חריף',
+  category: 'מנה עיקרית',
+  cuisine: 'ישראלי',
+  prepMinutes: 30,
+  ingredients: [
+    { name: 'ביצים', quantity: 4, unit: 'יחידה' },
+    { name: 'עגבניות', quantity: 0.5, unit: 'קילוגרם' },
+  ],
+  steps: ['לבשל את הרוטב', 'להוסיף ביצים ולכסות'],
+};
