@@ -1,3 +1,5 @@
+import DishArt from './DishArt.jsx';
+
 export function Loading({ text = 'טוען…' }) {
   return (
     <div className="state" role="status">
@@ -20,6 +22,7 @@ export function ErrorState({ error, onRetry }) {
 export function EmptyState({ title, children }) {
   return (
     <div className="state">
+      <DishArt category="מאפה" className="state-art" />
       <h2>{title}</h2>
       {children}
     </div>

@@ -1,9 +1,9 @@
-import { useState } from 'react';
 import { CATEGORIES, CUISINES, SORTS, TIME_LIMITS } from '../constants.js';
+import DishArt from './DishArt.jsx';
 import Field from './Field.jsx';
 
 export default function RecipeFilters({ params, onChange, onClear }) {
-  const [q, setQ] = useState(params.get('q') ?? '');
+  const category = params.get('category');
   const hasFilters = ['q', 'category', 'cuisine', 'maxMinutes'].some((key) => params.get(key));
 
   const select = (key) => ({
@@ -11,32 +11,18 @@ export default function RecipeFilters({ params, onChange, onClear }) {
     onChange: (event) => onChange(key, event.target.value),
   });
 
-  function handleSubmit(event) {
-    event.preventDefault();
-    onChange('q', q.trim());
-  }
-
-  function handleClear() {
-    setQ('');
-    onClear();
-  }
-
   return (
-    <form className="filters" role="search" onSubmit={handleSubmit}>
-      <div className="filters-search">
-        <Field label="חיפוש לפי שם מתכון או רכיב" hideLabel>
-          <input type="search" value={q} maxLength={100} placeholder="שם מתכון או רכיב, למשל עגבניות"
-            onChange={(event) => setQ(event.target.value)} />
-        </Field>
-        <button className="button">חיפוש</button>
+    <div className="filters">
+      <div className="categories" role="group" aria-label="קטגוריה">
+        {CATEGORIES.map((name) => (
+          <button key={name} type="button" className="category" aria-pressed={name === category}
+            onClick={() => onChange('category', name === category ? '' : name)}>
+            <DishArt category={name} />
+            {name}
+          </button>
+        ))}
       </div>
       <div className="filters-selects">
-        <Field label="קטגוריה">
-          <select {...select('category')}>
-            <option value="">הכול</option>
-            {CATEGORIES.map((name) => <option key={name}>{name}</option>)}
-          </select>
-        </Field>
         <Field label="סוג אוכל">
           <select {...select('cuisine')}>
             <option value="">הכול</option>
@@ -55,9 +41,9 @@ export default function RecipeFilters({ params, onChange, onClear }) {
           </select>
         </Field>
         {hasFilters && (
-          <button type="button" className="button button-quiet" onClick={handleClear}>ניקוי הסינון</button>
+          <button type="button" className="button button-quiet" onClick={onClear}>ניקוי הסינון</button>
         )}
       </div>
-    </form>
+    </div>
   );
 }

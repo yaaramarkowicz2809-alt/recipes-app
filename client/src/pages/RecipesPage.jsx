@@ -1,4 +1,5 @@
 import { useSearchParams } from 'react-router-dom';
+import Hero from '../components/Hero.jsx';
 import RecipeFilters from '../components/RecipeFilters.jsx';
 import RecipeGrid from '../components/RecipeGrid.jsx';
 import { EmptyState } from '../components/States.jsx';
@@ -21,8 +22,9 @@ export default function RecipesPage() {
 
   return (
     <>
-      <h1>מה מבשלים היום?</h1>
-      <RecipeFilters key={params.get('q')} params={params} onChange={change} onClear={() => setParams({})} />
+      {/* The key resets the search box when the query changes from outside it. */}
+      <Hero key={params.get('q')} query={params.get('q') ?? ''} onSearch={(q) => change('q', q)} />
+      <RecipeFilters params={params} onChange={change} onClear={() => setParams({})} />
       <RecipeGrid
         result={result}
         onPageChange={(page) => { change('page', page); window.scrollTo(0, 0); }}
