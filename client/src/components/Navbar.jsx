@@ -1,14 +1,12 @@
-import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 
 export default function Navbar() {
   const { user, loading, logout } = useAuth();
-  const navigate = useNavigate();
 
   async function handleLogout() {
     try {
       await logout();
-      navigate('/');
     } catch {
       // Still logged in; the navbar keeps showing it and the button can be pressed again.
     }

@@ -14,6 +14,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+/* Keeps a focused field from scrolling under the sticky navbar. */
+html { scroll-padding-top: 130px; }
+
 body {
   margin: 0;
   background: var(--page);
@@ -151,6 +154,9 @@ textarea { resize: vertical; }
 @media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 3s; } }
 
 @media (max-width: 720px) {
+  .container { padding-inline: 16px; }
+  .navbar nav { gap: 0; margin-inline: -7px; font-size: 0.93rem; }
+  .navbar nav a, .navbar .link-button { padding-inline: 7px; }
   .recipe-body { grid-template-columns: minmax(0, 1fr); }
   .panel { padding: 18px; }
   .filters-selects { grid-template-columns: 1fr 1fr; }

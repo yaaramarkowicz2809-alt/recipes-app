@@ -3,7 +3,7 @@ import { Review } from '../models/Review.js';
 import { HttpError } from '../utils/httpError.js';
 
 // Recalculates from all reviews rather than adjusting the old average, so it cannot drift.
-async function updateRecipeRating(recipeId) {
+export async function updateRecipeRating(recipeId) {
   const [stats] = await Review.aggregate([
     { $match: { recipeId } },
     { $group: { _id: null, average: { $avg: '$rating' }, count: { $sum: 1 } } },
