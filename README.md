@@ -29,6 +29,8 @@
    node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
    ```
 
+   ב־Windows, בחלון cmd, הפקודה הראשונה היא `copy server\.env.example server\.env`.
+
    את הפלט של הפקודה השנייה מדביקים בקובץ אחרי `JWT_SECRET=`. מי שעובד עם Atlas מחליף גם את `MONGODB_URI`.
 
 3. מפעילים MongoDB. עם Docker:
