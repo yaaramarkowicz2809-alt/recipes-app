@@ -1,8 +1,10 @@
 import dessert from './assets/photos/dessert.jpg';
 import drink from './assets/photos/drink.jpg';
 import main from './assets/photos/main.jpg';
+import pancakes from './assets/photos/pancakes.jpg';
 import pasta from './assets/photos/pasta.jpg';
 import pastry from './assets/photos/pastry.jpg';
+import pizza from './assets/photos/pizza.jpg';
 import salad from './assets/photos/salad.jpg';
 import shakshuka from './assets/photos/shakshuka.jpg';
 import side from './assets/photos/side.jpg';
@@ -21,13 +23,13 @@ export const CATEGORY_PHOTOS = {
 };
 
 const PHOTOS_BY_WORD = {
-  שקשוקה: shakshuka,
-  פסטה: pasta,
-  ספגטי: pasta,
+  'מנה עיקרית': { שקשוקה: shakshuka, פסטה: pasta, ספגטי: pasta, פיצה: pizza },
+  קינוח: { פנקייק: pancakes },
 };
 
-// A main dish named after a food we have a photo of gets that photo. Everything else gets its category's.
+// A recipe named after a food we have a photo of gets that photo. Everything else gets its category's.
 export function photoFor({ title, category }) {
-  const word = category === 'מנה עיקרית' && Object.keys(PHOTOS_BY_WORD).find((name) => title.includes(name));
-  return word ? PHOTOS_BY_WORD[word] : CATEGORY_PHOTOS[category];
+  const photos = PHOTOS_BY_WORD[category] ?? {};
+  const word = Object.keys(photos).find((name) => title.includes(name));
+  return word ? photos[word] : CATEGORY_PHOTOS[category];
 }

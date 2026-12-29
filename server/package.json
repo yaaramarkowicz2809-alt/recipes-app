@@ -6,6 +6,7 @@
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "seed": "node src/seed.js",
+    "seed:more": "node src/seed.js --more",
     "test": "node --test --test-concurrency=1 \"test/*.test.js\""
   },
   "dependencies": {

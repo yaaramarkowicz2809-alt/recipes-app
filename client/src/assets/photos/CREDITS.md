@@ -14,3 +14,5 @@
 | pastry.jpg | Conor Brown | https://unsplash.com/photos/sqkXyyj4WdE |
 | dessert.jpg | Hybrid Storytellers | https://unsplash.com/photos/6iNHI8joSH0 |
 | drink.jpg | Charity Beth Long | https://unsplash.com/photos/_PaXoN4_2s0 |
+| pizza.jpg | Aurélien Lemasson-Théobald | https://unsplash.com/photos/x00CzBt4Dfk |
+| pancakes.jpg | Jaqueline Pelzer | https://unsplash.com/photos/MytHEJlzdcM |
