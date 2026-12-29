@@ -113,4 +113,4 @@ client/
 
 ## תמונות
 
-תמונות האוכל שמורות בפרויקט, ורובן מ־Unsplash. שמות הצלמים נמצאים ב־[CREDITS.md](client/src/assets/photos/CREDITS.md). כל מתכון מקבל תמונה לפי השם או הקטגוריה שלו (`client/src/photos.js`).
+תמונות האוכל הן מ־Unsplash ושמורות בפרויקט. שמות הצלמים נמצאים ב־[CREDITS.md](client/src/assets/photos/CREDITS.md). כל מתכון מקבל תמונה לפי השם או הקטגוריה שלו (`client/src/photos.js`).
