@@ -1,3 +1,4 @@
+import chocolateBalls from './assets/photos/chocolate-balls.jpg';
 import dessert from './assets/photos/dessert.jpg';
 import drink from './assets/photos/drink.jpg';
 import main from './assets/photos/main.jpg';
@@ -24,7 +25,7 @@ export const CATEGORY_PHOTOS = {
 
 const PHOTOS_BY_WORD = {
   'מנה עיקרית': { שקשוקה: shakshuka, פסטה: pasta, ספגטי: pasta, פיצה: pizza },
-  קינוח: { פנקייק: pancakes },
+  קינוח: { פנקייק: pancakes, 'כדורי שוקולד': chocolateBalls },
 };
 
 // A recipe named after a food we have a photo of gets that photo. Everything else gets its category's.
