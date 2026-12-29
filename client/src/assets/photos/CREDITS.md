@@ -1,6 +1,6 @@
 # קרדיטים לתמונות
 
-כל התמונות מ־[Unsplash](https://unsplash.com), ברישיון חופשי לשימוש ([Unsplash License](https://unsplash.com/license)).
+התמונות בטבלה הן מ־[Unsplash](https://unsplash.com), ברישיון חופשי לשימוש ([Unsplash License](https://unsplash.com/license)).
 
 | קובץ | צילום | מקור |
 | --- | --- | --- |
@@ -17,3 +17,5 @@
 | pizza.jpg | Aurélien Lemasson-Théobald | https://unsplash.com/photos/x00CzBt4Dfk |
 | pancakes.jpg | Jaqueline Pelzer | https://unsplash.com/photos/MytHEJlzdcM |
 | chocolate-balls.jpg | Nature Zen | https://unsplash.com/photos/1FIZR8YWbzk |
+
+את `moroccan-fish.jpg` צילמה מפתחת הפרויקט.

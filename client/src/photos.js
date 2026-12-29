@@ -2,6 +2,7 @@ import chocolateBalls from './assets/photos/chocolate-balls.jpg';
 import dessert from './assets/photos/dessert.jpg';
 import drink from './assets/photos/drink.jpg';
 import main from './assets/photos/main.jpg';
+import moroccanFish from './assets/photos/moroccan-fish.jpg';
 import pancakes from './assets/photos/pancakes.jpg';
 import pasta from './assets/photos/pasta.jpg';
 import pastry from './assets/photos/pastry.jpg';
@@ -24,7 +25,13 @@ export const CATEGORY_PHOTOS = {
 };
 
 const PHOTOS_BY_WORD = {
-  'מנה עיקרית': { שקשוקה: shakshuka, פסטה: pasta, ספגטי: pasta, פיצה: pizza },
+  'מנה עיקרית': {
+    שקשוקה: shakshuka,
+    פסטה: pasta,
+    ספגטי: pasta,
+    פיצה: pizza,
+    'דגים מרוקאים': moroccanFish,
+  },
   קינוח: { פנקייק: pancakes, 'כדורי שוקולד': chocolateBalls },
 };
 
